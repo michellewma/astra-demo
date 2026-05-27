@@ -958,7 +958,7 @@ function IdleContent({
           </div>
         </div>
 
-        <div className="w-[320px] shrink-0 bg-bg-faint border border-border-secondary rounded-2xl p-6 flex flex-col gap-6 overflow-y-auto">
+        <div className="w-[320px] shrink-0 bg-bg-faint border border-border-secondary rounded-2xl p-6 flex flex-col gap-5 overflow-y-auto">
           <p className="text-heading text-text-primary">Settings</p>
           <SelectField
             label="Export type"
@@ -1031,7 +1031,6 @@ function IdleContent({
         </div>
         <Button
           variant="primary"
-          iconEnd={<Download size={16} />}
           onClick={onExport}
           disabled={!validation.canExport}
         >
